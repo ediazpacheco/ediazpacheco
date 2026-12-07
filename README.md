@@ -1,7 +1,10 @@
-Hi, I'm Ezequiel, a Python backend developer.
+Hi, I’m Ezequiel. I’m a technical lead working on machine learning platform services.
 
-In my spare time I maintain [taxomesh](https://github.com/ediazpacheco/taxomesh) and [letrastango.com](https://letrastango.com).
+I also build software for fun, usually around things I’m already interested in. I use LLMs and coding agents to write and review code, and to turn notes and research into a personal knowledge base I can keep adding to.
 
-taxomesh is a Python library for category graphs in which a category can have more than one parent. It keeps the graph in a YAML file, a JSON file, the Django ORM or a backend of your own, and it is on [PyPI](https://pypi.org/project/taxomesh/).
+## What I build outside work
 
-letrastango.com is a site about tango lyrics that I started in 2015. In 2026 I rebuilt it with Django and taxomesh, and with LLMs for the editorial work.
+- [LetrasTango](https://letrastango.com/), a catalogue of tango lyrics, works, artists and milongas. I rebuilt it in 2026 with LLMs and coding agents. It uses taxomesh in production.
+- [taxomesh](https://github.com/ediazpacheco/taxomesh), a Python library for multi-parent categories, ordered item placements and typed relations. The same API works with YAML, JSON and Django, backed by a shared contract test suite.
+
+[taxomesh on PyPI](https://pypi.org/project/taxomesh/) · [LinkedIn](https://www.linkedin.com/in/ezequiel-diaz-pacheco/)
